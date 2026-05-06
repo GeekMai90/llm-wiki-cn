@@ -54,7 +54,7 @@
 
 ```text
 请按这个仓库的 AI_INSTALL.md，帮我安装中文 LLM Wiki 工程包：
-https://github.com/<owner>/llm-wiki-cn
+https://github.com/GeekMai90/llm-wiki-cn
 
 我的 Obsidian vault 路径是：/path/to/my-vault
 ```
@@ -62,7 +62,7 @@ https://github.com/<owner>/llm-wiki-cn
 如果你想手动初始化：
 
 ```bash
-git clone https://github.com/<owner>/llm-wiki-cn.git
+git clone https://github.com/GeekMai90/llm-wiki-cn.git
 cd llm-wiki-cn
 python3 scripts/init_vault.py --vault "/path/to/my-vault" --name "第二大脑"
 ```
@@ -75,7 +75,7 @@ Codex 可以从 GitHub repo/path 安装 Skill：
 
 ```text
 请从这个 GitHub 路径安装 Skill：
-https://github.com/<owner>/llm-wiki-cn/tree/main/skills/llm-wiki-cn
+https://github.com/GeekMai90/llm-wiki-cn/tree/main/skills/llm-wiki-cn
 ```
 
 安装后重启 Codex，使 Skill 生效。
