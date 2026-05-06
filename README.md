@@ -1,5 +1,7 @@
 # LLM Wiki CN
 
+![LLM Wiki CN 封面图](assets/llm-wiki-cn-cover.png)
+
 中文 LLM Wiki 第二大脑工程包。
 
 这个项目把 Andrej Karpathy 提出的 **LLM Wiki** 方法论，整理成一套适合中文 Obsidian 用户使用的工程模板：包含 vault 目录结构、AI 操作规则、Codex Skill、来源分流机制、Readwise 自动流入工作流、初始化脚本和日常维护脚本。
